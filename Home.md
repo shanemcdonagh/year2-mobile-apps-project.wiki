@@ -1,4 +1,4 @@
-# Mobile Application Development Project G00371430
+# Mobile Application Development Project (G00371430)
 
 ## Introduction
 
