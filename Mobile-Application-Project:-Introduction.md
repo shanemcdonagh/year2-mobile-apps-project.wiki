@@ -1,5 +1,3 @@
-# **Mobile Application Project**
-
 ## Introduction
 
 Hello, and welcome to the user guide for my **Mobile Application Development** project. This wiki will guide the user in how to navigate and use the application, while also detailing each feature and the thought process behind it.
