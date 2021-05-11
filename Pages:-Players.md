@@ -1,0 +1,1 @@
+Onto the players page, which is formatted and operated in a similar fashion as the teams page.
