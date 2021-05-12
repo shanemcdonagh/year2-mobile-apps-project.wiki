@@ -15,7 +15,14 @@ When running the application for the first time, the user is greeted by the home
 
 On this page, the user has the option of selecting a team from the list. The purpose of this is for the user to have the ability to display their favorite team on their own personal user page, which will be showcased in more detail on its respective page.
 
-Once selected, the user can set their favorite team by clicking the **Set Favorite Team** button that is provided at the footer of the page. This button will continue to display while the user scrolls through the list for convenient usage
+Once selected, the user can set their favorite team by clicking the **Set Favorite Team** button that is provided at the footer of the page. This button will continue to display while the user scrolls through the list for convenient usage.
 
 ![](https://raw.githubusercontent.com/shanemcdonagh/G00371430_Project/main/G00371430/src/images/teams.PNG)
+
+To switch to another page, the user can simply select from the tabs provided at the bottom of the page.
+
+### Players
+
+Onto the players page, which operates in a similar fashion as the teams page. Like the previous page, the user can select from a list of this years "All Stars". The user can then set their selected player by clicking the **Set Favourite Player**, which will be showcased on their profile.
+
 
