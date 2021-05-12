@@ -8,5 +8,5 @@ This applications purpose is to provide information on basketball, specifically 
 
 However, this application will be used to mainly showcase all that I've learned throughout this module in _one, intuitive application_.
 
-Each wiki page will detail it's equivalent page within the application in detail, while providing the user with simple instructions on how to use the application to its fullest
+Each wiki page will describe its equivalent page within the application in detail, while providing the user with simple instructions on how to use the application to its fullest.
 
