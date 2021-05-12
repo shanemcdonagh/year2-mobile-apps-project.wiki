@@ -32,6 +32,8 @@ Onto the players page, which operates in a similar fashion as the teams page. Li
 
 The next page that the user can select from the tabs provided at the bottom of the page is the **Trophies** section, aka the **Championships** page. This page simply lists all the teams within the NBA who has won a championship, and the number of championships they have won as of this year. This lets the user know in a very fast manner which teams hold the most trophies within the league
 
+![Championships](https://raw.githubusercontent.com/shanemcdonagh/G00371430_Project/main/G00371430/src/images/championships.PNG)
 
-
+### Profile
+The remaining page that can be accessed from the tabs menu is the **Profile** section, also known as the **User** section. 
 
