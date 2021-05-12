@@ -17,5 +17,5 @@ On this page, the user has the option of selecting a team from the list. The pur
 
 Once selected, the user can set their favorite team by clicking the **Set Favorite Team** button that is provided at the footer of the page. This button will continue to display while the user scrolls through the list for convenient usage
 
-![](https://raw.githubusercontent.com/shanemcdonagh/G00371430_Project/main/G00371430/src/images/teams.PNG)# Teams
+![](https://raw.githubusercontent.com/shanemcdonagh/G00371430_Project/main/G00371430/src/images/teams.PNG)
 
