@@ -14,7 +14,7 @@ To switch to another page, the user can simply select from the tabs provided at 
 
 ### Players
 
-Onto the players page, which operates in a similar fashion as the teams page. Like the previous page, the user can select from a list of this years "All Stars". 
+Onto the players page, which operates in a similar fashion as the teams page. Like the previous page, the user can select from a list of this years **All Stars**. 
 
 The user can then set their player of choice by clicking the **Set Favourite Player**, which will be showcased on their profile.
 
