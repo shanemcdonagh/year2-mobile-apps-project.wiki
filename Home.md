@@ -10,3 +10,8 @@ However, this application will be used to mainly showcase all that I've learned 
 
 Each wiki page will describe its equivalent page within the application in detail, while providing the user with simple instructions on how to use the application to its fullest.
 
+## User Guide
+
+### Teams
+When running the application for the first time, the user is greeted by the home page, which in this case is the **Teams** page
+
