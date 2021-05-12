@@ -48,7 +48,6 @@ The user can also enter their name within the **Enter Name** field, which will t
 
 Based on what the user selected as their favourite team and player, their respective images will then be displayed on the page until the user decides to change them.
 
-In the event that the user changes these choices, the user must simply pull down on the page, which will then refresh with the newly selected favourites.
-
+In the event that the user changes these choices, the user must simply pull down on the page, which will then [refresh](https://github.com/shanemcdonagh/G00371430_Project/blob/main/G00371430/src/images/refresh.gif) the page with the newly selected favourites.
 
 ![User Profile](https://raw.githubusercontent.com/shanemcdonagh/G00371430_Project/main/G00371430/src/images/user-profile.PNG)
