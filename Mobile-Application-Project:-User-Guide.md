@@ -30,7 +30,7 @@ This lets the user know in a very fast manner which teams hold the most trophies
 
 ### Profile
 
-The remaining page that the user has access to from the tab menu is the **Profile** section, also known as the **User** page.
+The remaining page that the user has access to from the tabs menu is the **Profile** section, also known as the **User** page.
 
 On this page, the user is provided with a default profile picture of the NBA player Steph Curry. However, if the camera button provided is clicked, the user can capture a picture which will then replace the current avatar with what the user provided.
 
