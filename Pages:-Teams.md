@@ -1,4 +1,6 @@
-Welcome to the home page of the application, which contains all current NBA teams and what conference they compete in.
+# Teams
+
+When you run the application for the first time, you are greeted. Within this page
 
 On this page, the user has the option of selecting a team from the list. The purpose of this is for the user to display their favorite team on their own personal user page, which will be showcased in it's respective section within this wiki.
 
