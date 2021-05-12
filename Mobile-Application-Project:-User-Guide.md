@@ -24,7 +24,7 @@ The user can then set their player of choice by clicking the **Set Favourite Pla
 
 The next page that the user can select is the **Trophies** section, aka the **Championships** page. This page simply lists all the teams within the NBA who have won a championship, and the number of championships they have won as of this year. 
 
-This lets the user know in a very fast manner which teams hold the most trophies within the league
+This lets the user know in a very fast manner which teams hold the most trophies within the league.
 
 ![Championships](https://raw.githubusercontent.com/shanemcdonagh/G00371430_Project/main/G00371430/src/images/championships.PNG)
 
